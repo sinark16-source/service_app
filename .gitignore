@@ -1,0 +1,44 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Visual Studio
+.vs/
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Visual Studio cache
+.vs/
+
+# Private payment module
+backend/routers/payments.py
+
+# Bundled Java JDK - keep locally, do not upload
+backend/tests/oracleJdk-26/
+
+# Private payment tests
+backend/tests/test_payments.py
+backend/utils/invoice_pdf.py
